@@ -9,12 +9,10 @@ A gear motor turns a thread die. When I push the threaded stud lightly against t
 
   - LuatOS esp32c3
   - HX711 and 20kg load cell. 5kg works, but `bands.dead` in `main.c` should be increased.
-  - XL4015 buck converter board adjusted to 5V -- YP8/AMS1117 fails closed at 24V while the 78M05 on the L298N board works with 24V for a time but eventually fails. LM805 would be cheaper.
-    - 2 pole dip switch or some other way to disconnect the dev board if you use USB power 
-  - L298N board
-  - 32GP31ZY 24V 1544RPM gear motor
+  - LM7805 5V voltage regulator
+  - L298N board, soon to be replaced by BTN8982TA which ends up being a similar price but supports higher current and can also sense current
+  - 32GP31ZY 24V 1544RPM gear motor, soon to be replaced by 42GP-775 220RPM
   - 24V 5A power supply
-    - matching DC Female connector
   - M10 thread die and a 3D printed [die holder](http://aavogt.github.io/die_holder/) or [a die holder in a gearbox](http://aavogt.github.io/gear)
   - inductive proximity sensor (NPN NO up to 24V, M8)
   - EC11 relative encoder
